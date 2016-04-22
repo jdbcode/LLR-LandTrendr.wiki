@@ -93,6 +93,9 @@ There are as many layers to each of these images as there are years in your stac
 
 ## Labeled Outputs
 
+![label_output_diagram.png](https://github.com/jdbcode/imgs/blob/master/label_output_diagram.png)
+
+
 * **change label file**
   * **band 1**: Year of event onset for focal segment
   * **band 2**: Magnitude of event for focal segment
