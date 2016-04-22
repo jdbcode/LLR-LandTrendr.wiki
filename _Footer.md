@@ -1,1 +1,1 @@
-*modified from Robert Kennedy's [instructions](https://github.com/KennedyResearch/LandTrendr-2012/blob/master/docs/LandTrendr%20Users%20Guide.docx)*
+*modified from [Dr. Robert Kennedy's](http://ceoas.oregonstate.edu/profile/kennedy/) LandTrendr [instructions](https://github.com/KennedyResearch/LandTrendr-2012/blob/master/docs/LandTrendr%20Users%20Guide.docx)*
