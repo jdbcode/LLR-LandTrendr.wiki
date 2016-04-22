@@ -97,17 +97,30 @@ There are as many layers to each of these images as there are years in your stac
 
 Figure Reference|Band|Definition
 ---|---|---
-4|Band 1|Pre- event TC brightness for focal segment
-4|Band 2|Pre- event TC greenness for focal segment
-4|Band 3|Pre- event TC wetness for focal segment
+1|Band 1|Year of event onset for focal segment
+2|Band 2|Magnitude of event for focal segment
+3|Band 3|Duration of event for focal segment
+4|Band 4|Pre-event vertex value for focal segment
+5|Band 5|Post-event segment start year
+6|Band 6|Post-event segment magnitude
+7|Band 7|Post-event segment duration
+8|Band 8|Post-event vertex value
+
+
+
+Figure Reference|Band|Definition
+---|---|---
+4|Band 1|Pre-event TC brightness for focal segment
+4|Band 2|Pre-event TC greenness for focal segment
+4|Band 3|Pre-event TC wetness for focal segment
 2|Band 4|TC brightness delta for focal segment
 2|Band 5|TC greenness delta for focal segment
 2|Band 6|TC wetness delta for focal segment
-8|Band 7|Post- event TC brightness
-8|Band 8|Post- event TC greenness
-8|Band 9|Post- event TC wetness
-6|Band 12|TC brightness delta for post- event segment
-6|Band 11|TC greenness delta for post- event segment
+8|Band 7|Post-event TC brightness
+8|Band 8|Post-event TC greenness
+8|Band 9|Post-event TC wetness
+6|Band 12|TC brightness delta for post-event segment
+6|Band 11|TC greenness delta for post-event segment
 6|Band 12|TC wetness delta for post- event segment
 
 
