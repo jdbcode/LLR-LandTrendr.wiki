@@ -97,7 +97,7 @@ There are as many layers to each of these images as there are years in your stac
 
 Each class code gets a separate output file, with layers describing the key characteristics of the segments matching that code’s pattern. The file name will include the class name, and will be placed in a subdirectory of the outpus/index/ directory.  For example:   
 
-`/scenes/045029/outputs/nbr/nbr_lt_label/LT_v2.00_nbr_045029_paramset01_20130620_023954_greatest_fast_disturbance.bsq` 
+> /scenes/045029/outputs/nbr/nbr_lt_label/LT_v2.00_nbr_045029_paramset01_20130620_023954_greatest_fast_disturbance.bsq 
 
 These are ENVI format files. 
 Each file has four layers to describe each segment identified in the class syntax.  If you specify only one segment in your class, the output file for that class will have four layers.  Typically, however, we specify a focal segment, and then a successor placeholder segment after so we can track what happens after the event of interest.  Thus, the standard change label files typically include 8 layers.  
