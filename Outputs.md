@@ -1,5 +1,7 @@
 ## Fitted Outputs
 
+![tcb_change_oly_pen.jpg ]( imgs/tcb_change_oly_pen.jpg )
+
 Expanded definition of segmentation process outputs:
 
 * **_distrec.bsq**: disturbance – recovery ratio
