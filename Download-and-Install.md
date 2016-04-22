@@ -1,6 +1,6 @@
 ## Downloading
 
-Click on the "release" tab above and download the most recent version's .zip or .tar.gz source code. Decompress the code and place the code library somewhere that makes sense with your system of organization.
+Go to the [release](https://github.com/jdbcode/LLR-LandTrendr/releases) page and download the most recent version's .zip or .tar.gz source code. Decompress the code and place the code library somewhere that makes sense with your system of organization.
 
 ## Installing the IDL LandTrendr code
 
