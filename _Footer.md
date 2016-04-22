@@ -1,0 +1,1 @@
+*modified from Robert Kennedy's [instructions](https://github.com/KennedyResearch/LandTrendr-2012/blob/master/docs/LandTrendr%20Users%20Guide.docx)*
