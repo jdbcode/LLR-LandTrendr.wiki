@@ -1,3 +1,4 @@
+* [Home](https://github.com/jdbcode/LLR-LandTrendr/wiki)
 * [Introduction](https://github.com/jdbcode/LLR-LandTrendr/wiki/Introduction) 
 * [Outputs](https://github.com/jdbcode/LLR-LandTrendr/wiki/Outputs)
   * [Fitted Outputs](https://github.com/jdbcode/LLR-LandTrendr/wiki/Outputs#fitted-outputs)
