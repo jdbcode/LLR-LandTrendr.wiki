@@ -93,6 +93,19 @@ There are as many layers to each of these images as there are years in your stac
 
 ## Labeled Outputs
 
+**Labeled Outputs**
+
+Each class code gets a separate output file, with layers describing the key characteristics of the segments matching that code’s pattern. The file name will include the class name, and will be placed in a subdirectory of the outpus/index/ directory.  For example:   
+
+`/scenes/045029/outputs/nbr/nbr_lt_label/LT_v2.00_nbr_045029_paramset01_20130620_023954_greatest_fast_disturbance.bsq` 
+
+These are ENVI format files. 
+Each file has four layers to describe each segment identified in the class syntax.  If you specify only one segment in your class, the output file for that class will have four layers.  Typically, however, we specify a focal segment, and then a successor placeholder segment after so we can track what happens after the event of interest.  Thus, the standard change label files typically include 8 layers.  
+
+The following figure and table describe how the bands correspond to the segments: 
+
+
+
 ![label_output_diagram.png](https://github.com/jdbcode/imgs/blob/master/label_output_diagram.png)
 
 Figure Reference|Band|Definition
@@ -106,6 +119,20 @@ Figure Reference|Band|Definition
 7|Band 7|Post-event segment duration
 8|Band 8|Post-event vertex value
 
+Year of onset:  The year that the segment first shows evidence of having changed. Note that this does NOT correspond to the vertex year of the segment.  The vertex year at the beginning of the segment is the condition just before the event. We are interested in the first year when the change is detectable, not in the year before the event has occurred.  In other words, the reported year of onset is the first year after the starting vertex.  For the single-year case, this is intuitive, but for longer-duration disturbances, it is equally applicable. 
+
+Magnitude:  Magnitude is the total change from the start to the end of the segment, expressed in terms of percent cover.  Percent cover is defined using the model defined in the label parameters file (see above!). 
+
+Duration:  The duration in years of the segment.  This is the total length of the segment, defined as the start minus the end year, with a minimum of 1. 
+
+Pre-event vertex value:  This the index value of the segment starting point.  This is expressed in units of the original index. 
+
+**Spatial filtering**
+Once an image with a given class has been constructed, we can identify pixels adjacent in space that experienced an event at the same time.  These are grouped together into a single patch. This has three benefits:  First, few phenomena occur nicely fall into a single pixel, so this approach allows us to find the footprint of the change phenomenon.  Second, by counting the number of pixels in each patch, we can eliminate patches that are too small.  “Too small” is defined both by the user needs and the desire to validate the change – events smaller than a few pixels may be very difficult to validate, and thus it may be more truthful to create a map that only includes patches large enough for claims of accuracy to be meaningful.  Third, by filling in holes in otherwise complete patches, we can compensate for places where the algorithm might have missed something in the fitting process.  
+
+But making patches turns out to be tricky in some cases.  Do all pixels need to be affected in exactly the same year to be considered a patch?  What happens if the phenomenon of interest is harder to pin down temporally?   We’d still want adjacent pixels to be grouped together.  But for some phenomena, we don’t want any slop – if a pixels is off by a year, it’s a different event.  One could imagine the case where development is occurring in blocks rapidly from year to year, and it is important to keep each year’s patches together, even if they are immediately adjacent.  
+
+Thus, we have two types of spatial filtering.  “Tight” filtering is hardnosed and allows no slop.  “Loose” filtering allows pixels in a patch to have variability.  You set the degree of slop with a parameter for year of detection offset.  See the examples below.  
 
 
 Figure Reference|Band|Definition
@@ -124,15 +151,3 @@ Figure Reference|Band|Definition
 6|Band 12|TC wetness delta for post- event segment
 
 
-* **change label file**
-  * **band 1**: Year of event onset for focal segment
-  * **band 2**: Magnitude of event for focal segment
-  * **band 3**: Duration of event for focal segment
-  * **band 4**: Pre-event vertex value for focal segment
-  * **band 5**: Post-event -segment start year
-  * **band 6**: Post- event -segment magnitude
-  * **band 7**: Post- event -segment duration
-  * **band 8**: Post- event -vertex value
-
-
- 
