@@ -1,6 +1,11 @@
 ## Fitted Outputs
 
-![tcb_change_oly_pen.jpg ]( imgs/tcb_change_oly_pen.jpg )
+Example of a 3-band/RGB display of a LandTrendr fitted time series output (tasselled cap brightness index):
+
+![tcb_change_oly_pen.jpg ](https://github.com/jdbcode/imgs/blob/master/tcb_change_oly_pen.jpg)
+
+The image is a compressed example of the change occurring between three time periods (1984, 1998, 2012), as represented by write function memory insertion. It renders land that has changed from one period to the next with color, and areas that have not, with grayscale. The image subset is from an interesting area on the Olympic Peninsula (WA) that shows variation in forest management practices in private, state, Forest Service, and National Park Service land. Tan colors represent forest recovery over the entire 28-year period (disturbed prior to 1984), shades of blue/green are disturbances that have occurred more recently, and purplish colors indicate older disturbances that happened between the mid-eighties and early nineties. Take note of the differences in disturbance shape, size, continuity, and location over the landscape, and through time, as indicated by the color.
+
 
 Expanded definition of segmentation process outputs:
 
