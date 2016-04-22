@@ -1,9 +1,9 @@
-* Introduction 
-* Outputs
-  * Fitted Outputs
-  * Labeled Ouputs
-* Downloading and Installing
-  * Downloading
-  * Installing
-* Segmentation and Fitting
-* Change Label and Filtering
+* [Introduction](https://github.com/jdbcode/LLR-LandTrendr/wiki/Introduction) 
+* [Outputs](https://github.com/jdbcode/LLR-LandTrendr/wiki/Outputs)
+  * [Fitted Outputs]()
+  * [Labeled Outputs]()
+* [Downloading and Installing](https://github.com/jdbcode/LLR-LandTrendr/wiki/Download-and-Install)
+  * [Downloading]()
+  * [Installing]()
+* [Segmentation and Fitting](https://github.com/jdbcode/LLR-LandTrendr/wiki/Segmentation-and-Fitting)
+* [Change Label and Filtering](https://github.com/jdbcode/LLR-LandTrendr/wiki/Change-Label-and-Filtering)
