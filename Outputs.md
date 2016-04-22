@@ -1,1 +1,86 @@
-List and example of ouputs
+## Fitted Outputs
+
+Expanded definition of segmentation process outputs:
+
+* **_distrec.bsq**: disturbance – recovery ratio
+Band 1: largest single disturbance
+Band 2: largest single recovery
+Band 3: Scaled ratio between disturbance and recovery
+-1000 is all recovery, 0 is a balance, 1000 is all disturbance
+(-1500 = no change during time series)
+
+* **_durs.bsq**: duration of each segment (in image years between vertex points)
+Each band refers to the vertex point
+Example: Band1: 24 === an undisturbed trend with no intermediate points between start and end of image series
+Band1: 10, Band2: 10, Band 3: 4 ======a trend with 3 vertex points where there is a change in trend at image 10, image 20, and image 24.
+Band 1: Vertex 1
+Band 2: Vertex 2
+Band 3: Vertex 3
+Band 4: Vertex 4
+Band 5: Vertex 5
+Band 6: Vertex 6
+
+* **_mags.bsq**: magnitude of trend change 
+(ie. wetness is negative if disturbed or positive if growth)
+Band 1: Difference between trend vertex 1 and 2
+Band 2: Difference between trend vertex 2 and 3
+Band 3: Difference between trend vertex 3 and 4
+Band 4: Difference between trend vertex 4 and 5
+Band 5: Difference between trend vertex 5 and 6
+Band 6: Difference between trend vertex 6 and 7
+
+* **_stats.bsq*: statistics for the entire fit
+Band 1:P of f
+Band 2:f_stat
+Band 3:ms_regr
+Band 4:ms_resid
+Band 5:1=direct 2=interpolated
+Band 6:n_segments
+Band 7: first non-masked year for the pixel
+Band 8: number of non-masked years
+Band 9: The x offset for the pixel from which this pixel's values were taken if this pixel was interpolated.
+Band10: The y offset for the pixel from which this pixel's values were taken if this pixel was interpolated. 
+
+Layer 7 is now filled with the first non-masked year for the pixel. If there are clouds in the first few years, for example, the first year will be different from the earliest year of imagery. 
+Layer 8 is now filled with the number of non-masked years. If some areas of the landscape have consistent cloud cover, this number may be significantly lower than the number of years in the whole series, so this may help in evaluating the outputs
+
+* **_vertvals.bsq**: trend vertex values
+Band 1: Index value of first point in trend
+Band 2: Index value of second point
+Band 3: Index value of third point
+Band 4: Index value of fourth point
+Band 5: Index value of fifth point
+Band 6: Index value of sixth point
+Band 7: Index value of seventh point
+
+* **_vertyrs.bsq**: important years describing the trend
+(usually this is the year of disturbance or recovery);
+There are 7 bands because of the parameters set to find 6 vertices plus the first year (change this parameter to describe the trend with more or less vertices).
+Band 1: First year of stack/trend line
+Band 2: year of second point
+Band 3: year of third point
+Band 4: year of fourth point
+Band 5: year of fifth point
+Band 6: year of sixth point
+Band 7: year of seventh point
+
+* **_segmean.bsq**: the mean spectral value for the segment
+Band 1: Mean spectral value for the years in the first segment
+Band 2: Mean spectral value for the years in the second segment, if it exists. 
+etc.
+
+* **_segmse.bsq**: segment mean-square error image
+The mean-square error is simply the sum of each year's spectral value in a segment minus the mean spectral value of the segment, squared. Segments with more variability will show much higher values in this image. 
+Band 1: MSE of the first segment
+Band 2: MSE of the second segment, if it exists.
+Etc. up to Band 6. 
+Right now, the MSE layers are not behaving well if the original index is large – the number range wraps around and negative values result.  
+ 
+
+* **_source.bsq**: source spectral data sent to the segmentation algorithm
+* **_fitted.bsq**: the spectral data that comes out of the segmentation fitting
+Band # = image year of stack
+Band 1: the spectral value (source or fitted) for the first year in the stack
+Band 2: the spectral value for the second year, etc. 
+Etc. 
+There are as many layers to each of these images as there are years in your stack of input imagery. 
