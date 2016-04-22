@@ -82,4 +82,19 @@ Right now, the MSE layers are not behaving well if the original index is large â
   * **band 1**: the spectral value (source or fitted) for the first year in the stack
   * **band 2**: the spectral value for the second year, etc. 
   * etc. 
-There are as many layers to each of these images as there are years in your stack of input imagery. 
+There are as many layers to each of these images as there are years in your stack of input imagery.
+
+## Labeled Outputs
+
+* **change label file**
+  * **band 1**: Year of event onset for focal segment
+  * **band 2**: Magnitude of event for focal segment
+  * **band 3**: Duration of event for focal segment
+  * **band 4**: Pre-event vertex value for focal segment
+  * **band 5**: Post-event -segment start year
+  * **band 6**: Post- event -segment magnitude
+  * **band 7**: Post- event -segment duration
+  * **band 8**: Post- event -vertex value
+
+
+ 
