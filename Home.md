@@ -1,6 +1,6 @@
 Welcome to the _LLR-LandTrendr_ wiki!
 
-**These instructions are in progress, there may be some missing information - 4/25/2016
+**These instructions are in progress, there may be some missing information - 4/25/2016**
 
 * Get an [Introduction](https://github.com/jdbcode/LLR-LandTrendr/wiki/Introduction) to LLR-LandTrendr.
 
